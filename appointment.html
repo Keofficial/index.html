@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <h1>BOOK YOUR VISIT</h1>
+        <STYLE>
+            body{
+        
+                background-color:  #087e83;
+                margin: 0;
+                font-family: Arial,sans-serif;
+                width: 70%;
+            text-align: center;
+            }
+            .submit{
+                width: 30%;
+                background:blue;
+                color: white;
+                padding: 15px;
+                border: none;
+                border-radius: 5px;
+                margin-top: 20px;
+                cursor: pointer;
+                font-size: 15px;
+            }
+            textarea{
+                width: 70%;
+            }
+            label {
+                font-weight: bold;
+            width-size:70%;
+            }
+            select{
+                width: 60%;
+            }
+            input{
+                width: 60%;
+            }
+            
+
+        
+
+        </STYLE>
+    </head>
+    <body>
+        <form id="AppointmentForm">
+            <p>FILL REQUIRED DETAILS</p>
+            <label>PATIENT FULL NAME</label><br>
+            <input type="text" id="name" placeholder="Enter patient name"required><br><BR>
+             <label>PATIENT NUMBER</label><br>
+              <input type="text" id="patientNumber" placeholder="Enter patient number"required><br><BR>
+          <label>PHONE NUMBER</label><br>
+         
+            <input type="tel" id="phone" placeholder="Enter phone number"required><br><BR>
+             <label>SELECT DOCTOR</label><br>
+            <select id="doctor"required><br>
+                <option value="">select Doctor</option>
+                <option> Dr.James kamau</option>
+                <option> Dr.Gathare wou</option>
+               <option>Dr.David kipchumba</option>
+               <option>Dr.kipron Ruto</option>
+               <option>Dr.Rukia MSEMa</option>
+               <option>Dr.Otieno oloo</option>
+               <option>Dr.jeft </option>
+               <option>Dr.Joseph</option>
+               <option>Dr.Jane</option>
+               </select><br>
+                <label>DATE OF APPOINTMENT</label><br>
+              <input type="text" id="date appointment" placeholder="Enter appointment date"required><br><BR>
+               <input type="hidden" id="Appointment">
+               <label>APPOINTMENT TIME</label><br>
+               <select id="time" required>
+                <option value="">9:00 AM</option>
+                 <option value="">10:00 AM</option>
+                  <option value="">11:00 AM</option>
+                   <option value="">2:00 PM</option>
+                   <option value="">3:00 PM</option>
+               </select><br><br>
+               <label>REASON FOR APPOINTMENT</label><br>
+               <textarea id="reason" rows="4" placeholder="Enter reason for appointment" required></textarea><BR><BR>
+               <button type="submit" class="submit">BOOK APPOINTMENT</button><br>
+                <a href="c:\Users\Gkl\health.html">Back to Main</a>
+                    
+        </form>
+        <p id="message"></p>
+    </div>
+    <footer>
+    
+      
+        <p> Quality Health services for Everyone</p>
+          <p>© 2026 clinic</p>
+    </footer>
+    </body>
+</html>

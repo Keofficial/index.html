@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<htm>
+    <head>
+                <h1>LOGIN HERE</h1>
+    </head>
+    <style>
+        h2{
+            color: black;
+        }
+        body{
+        background-color: #087e83;
+        text-align: center;
+        }
+        button{
+            background-color:BLUE;
+        }
+        a{
+            color:white ;
+        }
+        input{
+            width: 50%;
+        }
+    </style>
+    <body>
+            <form onsubmit="login()">
+                <label>ENTER YOUR EMAIL</label><BR>
+                <input type="text" id="email" placeholder="Enter your email adress " required><br><br>
+                <label>ENTER PASSWORD</label><BR>
+                      <input type="text" id="password" placeholder="Enter your password"><br><br>
+                
+                      <button type="c:\Users\Gkl\patient record.html">LOGIN</button><br><br>
+                      <a href="c:\Users\Gkl\patient registration.html"> CLICK TO REGISTER</a><BR>
+                       <a href="c:\Users\Gkl\health.html">Back to Main</a><br><br>
+                    
+            </form>
+            </div>
+            <script>
+                function login(){
+                    event.preventDefault();
+                     const email= document.getElementById("email").value;
+                     const password=document.getElementById("password").value;
+                    if (email== "admin@gmail.com" && password=="123456789"){
+                       window.location.href="file:///C:/Users/Gkl/patient%20record.html";
+                    }
+                    else{
+                        alert("wrong login credentials")
+                    
+                    }
+                }
+            </script>
+            <p> Quality Health services for Everyone</p>
+          <p>© 2026 clinic</p>
+    </body>
+          </htm>
